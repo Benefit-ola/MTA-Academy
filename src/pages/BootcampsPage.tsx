@@ -29,7 +29,7 @@ function SideCard({
         {tag}
       </span>
       <h3 className="text-xl font-bold text-gray-900">{title}</h3>
-      <p className="text-sm text-gray-500 leading-relaxed">{description}</p>
+      <p className="text-4xl text-gray-500 leading-relaxed">{description}</p>
       <button className="flex items-center gap-1 text-sm font-semibold text-violet-700 hover:text-violet-900 transition-colors mt-1 group w-fit">
         Learn More
         <span className="inline-block transition-transform duration-200 group-hover:translate-x-1">

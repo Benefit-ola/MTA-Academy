@@ -37,7 +37,7 @@ const bootcamps: Bootcamp[] = [
     id: "pitching",
     title: "2-Day Intensive Pitching",
     description:
-      "Turn your idea into a high-stakes pitch that secures funding.",
+      "Perfect for founders and creators. Turn your messy idea into a high-stakes pitch that secures funding.",
     icon: <MdOutlineRocketLaunch />,
     badge: "4 Slots Left",
     features: ["1-on-1 Pitch Feedback", "Investor Deck Review"],
@@ -48,7 +48,7 @@ const bootcamps: Bootcamp[] = [
     id: "storytelling",
     title: "Storytelling for Leaders",
     description:
-      "Weave narrative into meetings, emails, and presentations to inspire action.",
+      "Learn to weave narrative into every meeting, email, and presentation to inspire team action.",
     icon: <MdAutoStories />,
     badge: "Limited Slots",
     features: ["Narrative Architecture", "Emotional Hook Design"],
@@ -60,7 +60,7 @@ const bootcamps: Bootcamp[] = [
     id: "negotiation",
     title: "Persuasive Negotiation",
     description:
-      "Psychological triggers and linguistic patterns for high-value deals.",
+     "Master the art of the 'Yes'. Psychological triggers and linguistic patterns for high-value deals.",
     icon: <MdCampaign />,
     features: ["Live Simulations", "Body Language Reading"],
     price: "$499",
@@ -74,19 +74,19 @@ const variantStyles: VariantStyles = {
     card: "bg-indigo-500/5 border border-indigo-400/20",
     button:
       "border border-indigo-400 text-indigo-300 hover:bg-indigo-400 hover:text-black",
-    icon: "text-indigo-400",
+    icon: "text-[#6200EE]",
   },
   tertiary: {
-    card: "bg-purple-500/10 border border-purple-400/30",
+    card: "bg-[#6200EE]/50 border ",
     button:
-      "bg-purple-600 text-white hover:-translate-y-1 hover:shadow-xl active:scale-95",
-    icon: "text-purple-400",
+      "bg-[#6200EE] text-white hover:-translate-y-1 hover:shadow-xl active:scale-95",
+    icon: "text-[#6200EE]",
   },
   neutral: {
     card: "bg-white/5 border border-white/10",
     button:
       "border border-white/20 text-white hover:bg-white hover:text-black",
-    icon: "text-gray-400",
+    icon: "text-[#6200EE]",
   },
 };
 
@@ -116,12 +116,12 @@ const BootcampCard: React.FC<{ bootcamp: Bootcamp }> = ({ bootcamp }) => {
       </div>
 
       {/* CONTENT */}
-      <div className="space-y-4 relative z-10">
-        <h3 className="text-xl sm:text-2xl font-bold text-white">
+      <div className="space-y-8 relative z-10">
+        <h3 className="text-2xl sm:text-4xl font-bold text-[#6200EE]">
           {bootcamp.title}
         </h3>
 
-        <p className="text-gray-300 text-sm leading-relaxed">
+        <p className="text-gray-300 text-xl leading-relaxed">
           {bootcamp.description}
         </p>
 

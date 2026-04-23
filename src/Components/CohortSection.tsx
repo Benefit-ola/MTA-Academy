@@ -28,7 +28,7 @@ const cohorts: Cohort[] = [
     id: "executive-presence",
     title: "Executive Presence",
     description:
-      "Designed for senior leaders. Master authority, body language, and vocal delivery.",
+      "Designed for senior leaders. Master the subtle cues of authority, body language, and vocal tonality that signal leadership",
     startDate: "2025-10-12T00:00:00",
     duration: "8 Weeks",
     slots: "4 Slots Left",
@@ -39,7 +39,7 @@ const cohorts: Cohort[] = [
     id: "public-speaking",
     title: "Public Speaking Mastery",
     description:
-      "Conquer any stage using storytelling and persuasive frameworks.",
+      "Conquer any stage. From storytelling frameworks to rhetorical devices, learn to engage and move large audiences.",
     startDate: "2025-11-05T00:00:00",
     duration: "6 Weeks",
     slots: "Limited Slots",
@@ -63,12 +63,17 @@ function getTimeLeft(targetDate: string): TimeLeft {
 
 /* ---------------- COUNTDOWN ---------------- */
 const Countdown: React.FC<{ targetDate: string }> = ({ targetDate }) => {
-  const [timeLeft, setTimeLeft] = useState(getTimeLeft(targetDate));
+  const [timeLeft, setTimeLeft] = useState(() => getTimeLeft(targetDate));
 
   useEffect(() => {
-    const interval = setInterval(() => {
+    const update = () => {
       setTimeLeft(getTimeLeft(targetDate));
-    }, 1000);
+    };
+
+    update(); // run immediately
+
+    const interval = setInterval(update, 60000); // ✅ updates every minute (enough for days/hours/mins)
+
     return () => clearInterval(interval);
   }, [targetDate]);
 
@@ -84,6 +89,7 @@ const Countdown: React.FC<{ targetDate: string }> = ({ targetDate }) => {
               {unit === "mins" ? "Min" : unit === "hours" ? "Hrs" : "Days"}
             </span>
           </div>
+
           {i < 2 && <div className="font-black text-base sm:text-lg">:</div>}
         </React.Fragment>
       ))}
@@ -115,10 +121,10 @@ const CohortCard: React.FC<{ cohort: Cohort }> = ({ cohort }) => {
         </div>
 
         <div>
-          <h3 className="text-xl sm:text-2xl font-bold mb-2">
+          <h3 className="text-xl sm:text-3xl font-bold mb-4">
             {cohort.title}
           </h3>
-          <p className="text-gray-600 text-sm leading-relaxed">
+          <p className="text-gray-600 text-lg leading-relaxed">
             {cohort.description}
           </p>
         </div>
@@ -137,7 +143,7 @@ const CohortCard: React.FC<{ cohort: Cohort }> = ({ cohort }) => {
             <p className="text-[9px] sm:text-[10px] uppercase text-gray-500 mb-1">
               Duration
             </p>
-            <p className="font-semibold text-xs sm:text-sm">
+            <p className="font-semibold text-lg sm:text-sm">
               {cohort.duration}
             </p>
           </div>
@@ -148,7 +154,7 @@ const CohortCard: React.FC<{ cohort: Cohort }> = ({ cohort }) => {
       <div className="space-y-4 mt-6 sm:mt-8">
         <div className="flex justify-between items-center">
           <p
-            className="text-xs sm:text-sm font-bold"
+            className="text-lg sm:text-sm "
             style={{ color: cohort.color }}
           >
             Starts In:

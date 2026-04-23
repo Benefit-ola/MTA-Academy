@@ -5,7 +5,7 @@ import { Link } from "react-router-dom";
 
 const CTASection: React.FC = () => {
   return (
-    <section className="py-10 max-w-7xl mx-auto px-10 mb-20">
+    <section className="py-5 max-w-7xl mx-auto px-10 mb-20">
       <div className="relative bg-[#6200EE] from-primary to-tertiary-container rounded-[3rem] p-16 md:p-24 overflow-hidden text-center text-on-primary">
         
         {/* decorative blobs */}
@@ -18,7 +18,7 @@ const CTASection: React.FC = () => {
             Start Your Speaking Journey Today
           </h2>
 
-          <p className="text-xl text-primary-fixed max-w-2xl mx-auto text-[#F8F9FA]">
+          <p className="text-2xl  max-w-2xl mx-auto text-[#F8F9FA]">
             Don't let your potential stay unheard. Join the next generation of academic and professional luminaries.
           </p>
 

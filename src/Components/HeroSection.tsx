@@ -17,7 +17,7 @@ export default function HeroSection() {
         <div className="flex flex-col lg:flex-row items-start gap-12">
           {/* LEFT */}
           <div className="flex flex-col gap-6 lg:w-1/2">
-            <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black leading-[1] tracking-tighter text-gray-900">
+            <h1 className="text-7xl sm:text-6xl md:text-7xl lg:text-8xl font-black leading-[1] tracking-tighter text-gray-900">
               Master the
               <br />
               Art of
@@ -27,15 +27,14 @@ export default function HeroSection() {
               with Confidence
             </h1>
 
-            <p className="text-base md:text-lg text-gray-500 leading-relaxed max-w-xl">
-              Forge your voice into a tool of clarity and influence. Join the
-              elite top 1% of communicators who lead with presence.
+            <p className="text-base md:text-xl text-gray-500 leading-relaxed max-w-xl">
+           Forge your voice into a tool of clarity and influence. Join the elite top 1% of communicators who lead with presence and command every room they enter.
             </p>
 
             {/* Buttons */}
            <div className="flex items-center gap-4 flex-wrap">
   <Link
-    to="/cohorts"
+    to="/programs"
     className="group inline-block bg-violet-600 text-white font-bold px-7 py-3.5 rounded-full text-sm transition-all duration-300 shadow-lg hover:-translate-y-1 hover:shadow-xl active:scale-95"
   >
     Join a Cohort
@@ -71,9 +70,9 @@ export default function HeroSection() {
           </div>
 
           {/* RIGHT */}
-          <div className="relative lg:w-1/2 flex justify-center">
-            {/* Image */}
-            <div
+          <div className="relative lg:w-1/2 flex justify-center mt-10">
+            
+            {/* <div
               className="w-full max-w-[520px] rounded-3xl overflow-hidden"
               style={{
                 background:
@@ -82,7 +81,7 @@ export default function HeroSection() {
               }}
             >
               <div className="relative w-full h-full flex items-end justify-center">
-                {/* Glow */}
+                
                 <div className="absolute top-0 left-1/2 -translate-x-1/2 w-40 h-56 opacity-60"
                   style={{
                     background:
@@ -90,7 +89,7 @@ export default function HeroSection() {
                   }}
                 />
 
-                {/* SVG */}
+                
                 <div className="relative z-10 flex items-end h-full">
                   <svg
                     viewBox="0 0 200 340"
@@ -102,7 +101,14 @@ export default function HeroSection() {
                   </svg>
                 </div>
               </div>
-            </div>
+            </div> */}
+                <div className="rounded-3xl sm:rounded-[2.5rem] overflow-hidden shadow-2xl rotate-0 lg:rotate-3 hover:rotate-0 transition-transform duration-700">
+            <img
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSLVa6kd37V7oZeoODDcaAz4jujuR_Z7aYxNlubg-pKH0Bc6sXlJoCGsHB_4eptHsCgn6nqr-rwM9Z6ziWUiTubTFFgQqOp0UGPualu0KWMniz49BGH9QVRYUaUIPis0z087MxDlyY72CUUU2iL5yviQm0PAb8puvLYu_bkDuPxkWkQvyJ3MPCBg_QrMlbWjJN8VgthktMyuMjVouNI4JZ3ymYHXRmfK1IpcMkNxn1JkN_-6EMpdzGRmUYz6IESQ161qBkcSrq7yci"
+              alt="Professional speaker on stage"
+              className="w-full h-[300px] sm:h-[400px] lg:h-[550px] object-cover"
+            />
+          </div>
 
             {/* TESTIMONIAL CARD */}
             <div className="absolute bottom-[-20px] md:bottom-[-30px] left-4 md:-left-6 bg-white rounded-2xl shadow-xl p-5 w-[200px] md:w-[230px] border border-gray-100 transition-all duration-300 hover:-translate-y-2">
@@ -115,11 +121,11 @@ export default function HeroSection() {
                 ))}
               </div>
 
-              <p className="text-xs text-gray-600 italic mb-3">
+              <p className="text-lg text-gray-600 italic mb-3">
                 "The transformation in my executive presence was immediate."
               </p>
 
-              <p className="text-xs font-bold text-gray-800">
+              <p className="text-lg font-bold text-gray-800">
                 — David Chen
               </p>
             </div>
